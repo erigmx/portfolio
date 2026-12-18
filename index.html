@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Eri Gomes de Morais · Portfólio</title>
+<meta name="claude:search" content="Portfólio de Eri Gomes de Morais, estudante de Engenharia de Software em Salvador. Mostra projetos em Java e CSS do GitHub, como o simulador PokeSal, em pôsteres de cores chapadas sobre fundo grafite. Estilo editorial, parecido com diários de cinema.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --font-display:Georgia,"Times New Roman",serif;
+  --font-sans:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",monospace;
+  --bg:#14181c;--sf:#1c2228;--ln:#2c343c;--tx:#e8edf1;--mu:#8b98a5;--or:#ff8a1f;--gr:#2fd567;--bl:#4cc2ff;--pk:#ff6b8b;--ink:#14181c;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f3efe6;--sf:#fffdf8;--ln:#d9d3c4;--tx:#1a1d21;--mu:#6b6f76;--or:#e86f00;--gr:#14a84a;--bl:#1d9fdc;--pk:#e8436a}}
+:root[data-theme="light"]{--bg:#f3efe6;--sf:#fffdf8;--ln:#d9d3c4;--tx:#1a1d21;--mu:#6b6f76;--or:#e86f00;--gr:#14a84a;--bl:#1d9fdc;--pk:#e8436a}
+:root[data-theme="dark"]{--bg:#14181c;--sf:#1c2228;--ln:#2c343c;--tx:#e8edf1;--mu:#8b98a5;--or:#ff8a1f;--gr:#2fd567;--bl:#4cc2ff;--pk:#ff6b8b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;height:auto}
+body{background:var(--bg);color:var(--tx);font-family:var(--font-sans);line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.w{
+  width:100%;
+  max-width:1360px; /* ocupa bem notebooks sem espalhar demais em monitores ultrawide */
+  margin:0 auto;
+  padding:0 clamp(20px, 4vw, 56px);
+}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--ln)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:56px}
+.brand{font-family:var(--font-display);font-weight:700;font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.nl{display:flex;gap:4px;align-items:center}
+.nl a,.nl button{font:600 .72rem/1 var(--font-mono);letter-spacing:.09em;text-transform:uppercase;color:var(--mu);text-decoration:none;padding:9px 11px;background:none;border:0;cursor:pointer;border-radius:4px}
+.nl a:hover,.nl button:hover{color:var(--tx);background:var(--sf)}
+@media(max-width:600px){.nl a.h{display:none}}
+.hero{padding:76px 0 56px;border-bottom:1px solid var(--ln)}
+.lab{font-family:var(--font-mono);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.lab b{color:var(--gr)}
+h1{font-family:var(--font-display);font-weight:700;font-size:clamp(2.6rem,9vw,5.6rem);line-height:.98;letter-spacing:-.025em;margin:18px 0 22px}
+h1 em{font-style:italic;color:var(--or)}
+.bio{max-width:560px;color:var(--mu);font-size:1.08rem}
+.bio strong{color:var(--tx);font-weight:600}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.b{display:inline-block;text-decoration:none;font-family:var(--font-mono);font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:13px 20px;border-radius:4px;border:2px solid var(--tx);color:var(--tx)}
+.b:hover{background:var(--tx);color:var(--bg)}
+.b.s{background:var(--gr);border-color:var(--gr);color:var(--ink)}
+.b.s:hover{background:var(--tx);border-color:var(--tx);color:var(--bg)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-top:44px;border:1px solid var(--ln);border-radius:6px;background:var(--sf)}
+.f{padding:18px 20px;border-right:1px solid var(--ln)}.f:last-child{border-right:0}
+.f b{display:block;font-family:var(--font-display);font-size:1.7rem}
+.f span{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mu)}
+@media(max-width:560px){.f{border-right:0;border-bottom:1px solid var(--ln)}.f:last-child{border-bottom:0}}
+section{padding:56px 0;border-bottom:1px solid var(--ln)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ln);padding-bottom:10px;margin-bottom:26px}
+.sh h2{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);font-weight:700}
+.sh span{font-family:var(--font-mono);font-size:.72rem;color:var(--mu);letter-spacing:.08em;text-transform:uppercase}
+.posters{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px}
+.pt{display:block;text-decoration:none;color:inherit}
+.pic{aspect-ratio:2/3;border-radius:5px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink);position:relative;outline:2px solid transparent;outline-offset:3px;transition:outline-color .15s,transform .15s}
+.pt:hover .pic{outline-color:var(--tx);transform:translateY(-3px)}
+.pic .n{font:700 .7rem/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;gap:8px}
+.pic h3{font-family:var(--font-display);font-size:1.75rem;line-height:1.02;letter-spacing:-.02em}
+.pic small{display:block;margin-top:10px;font:700 .68rem/1.3 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.cap{padding:12px 2px 0}
+.cap p{font-size:.88rem;color:var(--mu)}
+.cap .st{margin-top:8px;font-family:var(--font-mono);font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--tx);line-height:1.6;display:flex;flex-wrap:wrap;row-gap:2px}
+.cap .st i{font-style:normal;color:var(--mu);margin:0 5px}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:44px}
+@media(max-width:720px){.about{grid-template-columns:1fr}}
+.about p{color:var(--mu);margin-bottom:14px}
+.about p:first-child{color:var(--tx);font-family:var(--font-display);font-size:1.35rem;line-height:1.35}
+.grp{margin-bottom:22px}
+.grp h4{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font-family:var(--font-mono);font-size:.78rem;font-weight:500;padding:6px 12px;border-radius:4px;background:var(--sf);border:1px solid var(--ln)}
+.tags span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c);margin-right:8px}
+.ct{border-bottom:0;padding-bottom:80px}
+.ct h2{font-family:var(--font-display);font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.02em;line-height:1.05;margin:14px 0 20px}
+.ct p{color:var(--mu);max-width:480px}
+footer{border-top:1px solid var(--ln);padding:26px 0;font-family:var(--font-mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script>
+const {useState}=React;
+const html=htm.bind(React.createElement);
+const GH="https://github.com/erigmx",LI="https://www.linkedin.com/in/erigomesmorais";
+
+const PROJECTS=[
+ {n:"01",t:"PokeSal",k:"Simulador de batalha",bg:"var(--or)",tag:"Trabalho em equipe",
+  d:"Simulador de batalhas por turnos em Java. Atuei na lógica de combate, regras de terreno e cobertura de testes unitários com JUnit e Mockito.",
+  s:["Java","JUnit","SonarQube","Mockito"],u:"https://github.com/Gsouza-ai/PokeSal"},
+ {n:"02",t:"Solent",k:"Engenharia de Requisitos",bg:"var(--bl)",tag:"Projeto Acadêmico",
+  d:"Sistema web de agendamentos desenvolvido de ponta a ponta — da análise de requisitos à API em Spring Boot e interface em React.",
+  s:["Java","Spring Boot","React"],u:GH+"/Solent-Agendamentos"},
+ {n:"03",t:"WorkNet",k:"Páginas do site",bg:"var(--pk)",tag:"Projeto Acadêmico",
+  d:"Interface responsiva para plataforma de serviços sob demanda, construída com HTML semântico e CSS focado em usabilidade.",
+  s:["HTML","CSS"],u:GH+"/Trabalho_WorkNet"},
+ {n:"04",t:"Links de Afiliados",k:"Em andamento",bg:"var(--gr)",tag:"Projeto pessoal",
+  d:"Automação em Python para organizar, padronizar e gerenciar links de afiliados da Shopee, Amazon e Mercado Livre.",
+  s:["Python","Automação"],u:GH}
+];
+const STACK=[
+ {g:"Linguagens",c:"var(--or)",x:["Java","Python","JavaScript"]},
+ {g:"Web",c:"var(--bl)",x:["Spring Boot","React","HTML","CSS"]},
+ {g:"Qualidade",c:"var(--gr)",x:["JUnit","SonarQube","Mockito"]},
+ {g:"Base",c:"var(--pk)",x:["POO","Estruturas de dados","Padrões de projeto"]},
+ {g:"Dados",c:"var(--pk)",x:["SQL","PostgreSQL"]}
+];
+
+function Poster({p}){
+ return html`<a class="pt" href=${p.u} target="_blank" rel="noopener">
+  <div class="pic" style=${{background:p.bg}}>
+   <div class="n"><span>${p.n}</span><span>${p.tag}</span></div>
+   <div><h3>${p.t}</h3><small>${p.k}</small></div>
+  </div>
+  <div class="cap"><p>${p.d}</p>
+   <div class="st">${p.s.map((s,i)=>html`<span key=${s}>${i?html`<i>/</i>`:""}${s}</span>`)}</div>
+  </div>
+ </a>`;
+}
+function App(){
+ const [th,setTh]=useState(null);
+ const sys=()=>matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";
+ const cur=th||sys();
+ const toggle=()=>{const n=cur==="dark"?"light":"dark";setTh(n);document.documentElement.dataset.theme=n};
+ return html`<div>
+  <nav><div class="w">
+   <div class="brand">Eri Gomes</div>
+   <div class="nl">
+    <a class="h" href="#projetos">Projetos</a><a class="h" href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    <button onClick=${toggle}>${cur==="dark"?"Claro":"Escuro"}</button>
+   </div>
+  </div></nav>
+  <main class="w">
+   <header class="hero">
+    <div class="lab"><b>●</b> Salvador, Bahia · Buscando estágio</div>
+    <h1>Eri Gomes<br/>de <em>Morais</em></h1>
+    <p class="bio">Estudante de <strong>Engenharia de Software</strong> na UCSal. Escrevo em Java, Python e React, e gosto de resolver o problema antes de abrir o editor.</p>
+    <div class="btns">
+     <a class="b s" href="#projetos">Ver projetos</a>
+     <a class="b" href=${GH} target="_blank" rel="noopener">GitHub</a>
+     <a class="b" href=${LI} target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="facts">
+     <div class="f"><b>2028</b><span>Previsão de formatura</span></div>
+     <div class="f"><b>4</b><span>Projetos aqui</span></div>
+     <div class="f"><b>119</b><span>Commits no PokeSal</span></div>
+    </div>
+   </header>
+
+   <section id="projetos">
+    <div class="sh"><h2>Projetos</h2><span>${PROJECTS.length} entradas</span></div>
+    <div class="posters">${PROJECTS.map(p=>html`<${Poster} p=${p} key=${p.t}/>`)}</div>
+   </section>
+
+   <section id="sobre">
+    <div class="sh"><h2>Sobre</h2><span>Stack</span></div>
+    <div class="about">
+     <div>
+      <p>Construo software com foco em arquitetura limpa, testes automatizados e código sustentável.</p>
+      <p>Estudante de Engenharia de Software, aplico padrões de projeto, análise estática e revisão de código no dia a dia de projetos colaborativos. Transformo requisitos complexos em sistemas reais — de plataformas de gestão e agendamento a simuladores e APIs.</p>
+     </div>
+     <div>${STACK.map(s=>html`<div class="grp" key=${s.g}><h4>${s.g}</h4>
+      <div class="tags">${s.x.map(x=>html`<span key=${x} style=${{"--c":s.c}}>${x}</span>`)}</div></div>`)}</div>
+    </div>
+   </section>
+
+   <section id="contato" class="ct">
+    <div class="lab">Contato</div>
+    <h2>Vamos conversar?</h2>
+    <p>Estou procurando uma primeira experiência em desenvolvimento de software, se quiser bater um papo você pode me achar por esses links.</p>
+    <div class="btns">
+     <a class="b s" href=${LI} target="_blank" rel="noopener">LinkedIn</a>
+     <a class="b" href=${GH} target="_blank" rel="noopener">GitHub</a>
+    </div>
+   </section>
+  </main>
+  <footer><div class="w">© 2026 Eri Gomes de Morais</div></footer>
+ </div>`;
+}
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App}/>`);
+</script>
+</body>
+</html>
